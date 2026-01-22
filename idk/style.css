@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.6);
+  z-index: 10;
+}
+
+header h1 {
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 30px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+
+
+.hero {
+  height: 100vh;
+  width: 100%;
+  background-image: url("84770f_55e52c1ac81f450fadd6509cbc317d0b~mv2.avif");
+
+
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+}
+
+.hero-text {
+  padding-left: 120px;
+  color: white;
+}
+
+.hero-text h1 {
+  font-size: 64px;
+  font-weight: 300;
+}
+
+.hero-text span {
+  letter-spacing: 6px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+
+
+
+
+
+
+.hero h2 {
+  font-size: 60px;
+  font-weight: 300;
+}
+
+.hero span {
+  display: block;
+  letter-spacing: 6px;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* BIOGRAPHY */
+.section {
+  min-height: 100vh;
+  padding: 140px 80px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+ 
+}
+
+.section h2 {
+  font-size: 48px;
+  margin-bottom: 30px;
+}
+
+.section p {
+  line-height: 1.7;
+  color: #ccc;
+}
+
+.section img {
+  width: 100%;
+  object-fit: cover;
+}
+
+/* CONTACT */
+.contact {
+  min-height: 100vh;
+  padding: 140px 80px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #555;
+  padding: 10px;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+.contact button {
+  padding: 10px 40px;
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .section,
+  .contact {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h2 {
+    font-size: 40px;
+  }
+}
+
+.about-section {
+  min-height: 100vh;
+  padding: 140px 80px;
+  display: grid;
+  grid-template-columns: 1.5fr 0.5fr; /* ტექსტი ფართო, ფოტო ვიწრო */
+  gap: 80px;
+  align-items: center;
+}
+
+
+.about-text {
+  max-width: 520px;
+}
+
+.about-photo img {
+  width: 100%;
+  height: 520px;        /* გრძელი */
+  object-fit: cover;
+}
+
+
+/* მხოლოდ მობილურზე გადადის ქვემოთ */
+@media (max-width: 900px) {
+  .about-section {
+    grid-template-columns: 1fr;
+    padding: 120px 30px;
+  }
+
+  .about-photo img {
+    height: 600px;
+  }
+}
+
+
+
+
